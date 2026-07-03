@@ -1,8 +1,19 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'brandFont';
+  src:
+    url('../fonts/fishfinger_font.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary-green: #329450;
+  --fontTitle: 'brandFont', sans-serif;
 }
 
 @theme inline {
@@ -15,12 +26,17 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #f6f3e5;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: oklch(0.975 0.012 95);
+
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.font-title{
+  font-family: var(--fontTitle);
+}
+
