@@ -64,11 +64,3 @@ public/
 ├── img/                     # Site images
 ├── logo.ico                 # Favicon
 └── logo.svg                 # SVG logo
-```
-
-## Business Info
-
-- **Location:** Mexico City (Central)
-- **Hours:** Monday–Saturday, 9:00 AM – 8:00 PM
-- **WhatsApp:** [+52 55 2752 2093](https://wa.me/525527522093)
-- **Instagram:** [@miaugatoverde](https://instagram.com/miaugatoverde)
